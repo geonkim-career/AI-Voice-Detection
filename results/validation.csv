@@ -1,0 +1,4 @@
+model,threshold,BA,AUC
+Dummy,0.5,0.5,0.5
+Logistic Regression,0.5,1.0,1.0
+MLP,0.5,1.0,1.0
